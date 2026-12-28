@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How Vibe46 handles your taps, photos and shared rhythms. 了解 Vibe46 如何处理拍拍、背景照片和分享内容。">
+<title>Vibe46 · Privacy Policy · 隐私政策</title>
+<link rel="icon" type="image/png" href="./vibe46.png">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fdfcff;--glow:#efebff;--ink:#221f34;--body:#49475c;--dim:#655f78;--accent:#6043a0;--line:#dedbeb;--tint:#f3effc;--chip:#fff;--button:#563993;--onbutton:#fff}
+@media(prefers-color-scheme:dark){
+:root{--bg:#171520;--glow:#2b2342;--ink:#f7f3ff;--body:#dbd6e7;--dim:#bcb5cf;--accent:#c6adff;--line:#393547;--tint:#282339;--chip:#262238;--button:#d0bdff;--onbutton:#24173f}
+}
+html{background:var(--bg);font:17px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(ellipse 100% 27rem at 50% -8rem,var(--glow),transparent)}
+article{max-width:44rem;padding:0 clamp(1.2rem,5vw,2.5rem) 3rem;margin:auto;overflow-wrap:anywhere}
+article:lang(zh){line-height:1.82}
+#zh{display:none}
+#zh:target,html[data-zh] #zh{display:block}
+#zh:target~#en,html[data-zh] #en{display:none}
+html[data-zh] #en:target{display:block}
+html[data-zh]:has(#en:target) #zh{display:none}
+nav,.brand,footer{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+nav,footer{justify-content:space-between}
+nav{padding:1.45rem 0 .7rem}
+.brand{font-size:1.32rem;font-weight:700;letter-spacing:-.045em}
+.brand img{width:2.8rem;height:2.8rem;border-radius:26%;box-shadow:0 2px 10px #3726560e,0 0 0 1px #765a9c13}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.switch,.contact{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:2rem;padding:.45rem 1.1rem;font-size:.9rem;font-weight:600;text-decoration:none}
+.switch{border:1px solid var(--line);background:var(--chip)}
+.switch:hover,.contact:hover{box-shadow:0 0 0 2px var(--accent)}
+header{padding:2.15rem 0 1.85rem}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2.22rem,7vw,3.15rem);line-height:1.12;letter-spacing:-.045em;font-weight:720}
+h2{font-size:1.29rem;font-weight:660;letter-spacing:-.022em;line-height:1.38;margin:0 0 .75rem;text-wrap:balance}
+h1:lang(zh),h2:lang(zh){letter-spacing:.005em}
+p{color:var(--body);text-wrap:pretty}
+p+p{margin-top:.76rem}
+strong{font-weight:635;color:var(--ink)}
+.meta,footer{font-size:.86rem;color:var(--dim)}
+.meta{margin-top:.7rem}
+.lead{font-size:1.15rem;line-height:1.6;color:var(--ink);margin-top:1.35rem}
+section{padding:1.66rem 0 1.8rem;border-top:1px solid var(--line)}
+code{color:var(--accent);font:600 .94em ui-monospace,monospace}
+.help{border:none;border-radius:1.25rem;padding:clamp(1.15rem,4vw,1.65rem);background:var(--tint);margin:.1rem 0 1.85rem}
+.contact{background:var(--button);color:var(--onbutton);margin-top:1.05rem;gap:.58rem}
+.host{font-size:.87rem;line-height:1.65;color:var(--dim);margin-bottom:1.6rem}
+footer{padding-top:1rem;border-top:1px solid var(--line)}
+@media(max-width:480px){html{font-size:16px}nav{padding-top:1.15rem}header{padding-top:1.55rem}.brand img{width:2.6rem;height:2.6rem}}
+@media print{nav,footer{display:none}article{max-width:none;padding:0}html{font-size:11pt}body,.help{background:none}.help{padding:0}.contact{color:inherit;padding:0}.contact:after{content:attr(href)}h2{break-after:avoid}p{orphans:3;widows:3}}
+</style>
+<script>
+function setLanguage() {
+  const zh = location.hash === '#zh' || (location.hash !== '#en' && /^zh/i.test(navigator.language));
+  document.documentElement.toggleAttribute('data-zh', zh);
+  document.documentElement.lang = zh ? 'zh-Hans' : 'en';
+}
+setLanguage();
+addEventListener('hashchange', setLanguage);
+</script>
+</head>
+<body>
+<main>
+<article lang="zh-Hans" id="zh">
+<nav aria-label="语言选择"><span class="brand"><img src="./vibe46.png" width="120" height="120" alt="">Vibe46</span><a class="switch" lang="en" hreflang="en" href="#en">English</a></nav>
+<header>
+<h1>隐私政策</h1>
+<p class="meta">Vibe46 for iOS · <time datetime="2026-12-28">2026 年 12 月 28 日</time>生效</p>
+<p class="lead">你可以离线录制和回放拍拍，无需注册账号。你的节奏和背景照片保存在设备上，Vibe46 不会把它们上传到我们的服务器。</p>
+</header>
+<section>
+<h2>手机里保存了什么？</h2>
+<p><strong>拍拍节奏。</strong> 你轻点屏幕时，Vibe46 记录每一下的时间，用来重现节奏。录拍拍不使用麦克风。你创建和确认收下的节奏会保存在本机，连同名称、保存时间、来源和定时设置。</p>
+<p><strong>背景照片。</strong> 只有你主动选择图片并应用为背景后，Vibe46 才会在本机保存一份压缩副本，用于显示背景。原图不会被改动。</p>
+<p>Vibe46 没有接入第三方广告或行为分析工具，也不跨 App 跟踪你。</p>
+</section>
+<section>
+<h2>对方能收到什么？</h2>
+<p>你可以复制以 <code>V46.</code> 开头的拍拍码，或通过系统分享菜单发送节奏文件。拍拍码包含动作和时间信息，文件还可能包含力度和来源标记。两者都不含背景照片、收藏名称、录音或视频。</p>
+<p><strong>拿到副本的人都可以回放和转发。</strong> Vibe46 不为拍拍码或文件加密，也无法在发出后将其撤回。请只分享你愿意让对方保留的内容。</p>
+<p>复制时，系统会把拍拍码放入剪贴板。收件箱只在你粘贴文字或打开文件时读取相应内容，确认收下后才会保存。分享文件时，Vibe46 会生成临时副本，并在系统分享结束时尝试删除。你选择的聊天或文件服务会按其隐私政策处理你发给它的内容。</p>
+</section>
+<section>
+<h2>怎样删除自己的内容？</h2>
+<p>在「我的拍拍」或「收件箱」找到相应节奏，点「删除」并确认。要移除背景照片副本，点「换背景」中的「恢复默认雨夜」。</p>
+<p>已保存的内容会留在本机，直到你删除、替换或清除应用数据。要清除全部本地数据，请在 iOS 中选择「删除 App」。「卸载 App」会保留文稿与数据。</p>
+<p>系统备份可能包含应用数据，取决于你的备份设置。请在相应服务中单独管理备份、已导出文件和发出的消息。删除本机数据不会清除他人保存的副本。</p>
+</section>
+<section class="help">
+<h2>联系运营方</h2>
+<p>Vibe46 由大连布米电子商务有限公司运营。如需查询、更正或删除我们持有的信息，或撤回同意，请在 AI46 Labs 官网的「与我们同行」表单中注明「Vibe46 隐私」。无需提供照片或拍拍码。</p>
+<p>我们使用你填写的称呼、联系方式和来信内容处理和回复请求，仅在处理请求及满足法定留存要求所需的期限内保留。官网使用 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> 防止垃圾来信。我们无法远程访问或删除只保存在你设备上的数据。</p>
+<a class="contact" href="https://ai46labs.com/#join">打开联系表单 <span aria-hidden="true">↗</span></a>
+</section>
+<p class="host">本页托管于 GitHub Pages。访问本页时，GitHub 会出于安全目的记录 IP 地址。详见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+<footer><span>Vibe46 · AI46 Labs</span><a href="#zh">回到顶部 ↑</a></footer>
+</article>
+
+<article lang="en" id="en">
+<nav aria-label="Language"><span class="brand"><img src="./vibe46.png" width="120" height="120" alt="">Vibe46</span><a class="switch" lang="zh-Hans" hreflang="zh-Hans" href="#zh">简体中文</a></nav>
+<header>
+<h1>Privacy Policy</h1>
+<p class="meta">Vibe46 for iOS · Effective <time datetime="2026-12-28">December 28, 2026</time></p>
+<p class="lead">You can record and replay taps offline without an account. Vibe46 stores your rhythms and background photo on your device and does not upload them to our servers.</p>
+</header>
+<section>
+<h2>What stays on your phone?</h2>
+<p><strong>Tap rhythms.</strong> Vibe46 records the timing of each tap so it can replay the pattern. Recording taps does not use the microphone. The rhythms you save or accept in the inbox stay on your device, along with their names, save dates, sources and your timer settings.</p>
+<p><strong>Background photo.</strong> When you choose and apply a photo, Vibe46 stores a compressed copy on your device to display as a background. Your original photo stays unchanged.</p>
+<p>Vibe46 uses no third-party advertising or behavioral analytics tools and does not track you across apps.</p>
+</section>
+<section>
+<h2>What does the recipient get?</h2>
+<p>You can copy a tap code starting with <code>V46.</code> or send a rhythm file through the system share sheet. The code contains tap actions and timing. A file can also include intensity and a source label. Neither contains your photo, saved name for the rhythm, audio or video.</p>
+<p><strong>Anyone with a copy can replay or forward it.</strong> Vibe46 does not encrypt codes or files and cannot recall them after you send them. Only share what you are comfortable letting someone keep.</p>
+<p>Copying puts the code on the system clipboard. The inbox reads the text you paste or the file you open, then saves the rhythm only when you accept it. When sharing a file, Vibe46 creates a temporary copy and tries to remove it when sharing ends. Messaging and file services you choose handle what you send under their own privacy policies.</p>
+</section>
+<section>
+<h2>How can you delete your data?</h2>
+<p>Find the rhythm in My Taps (我的拍拍) or Inbox (收件箱), choose Delete (删除) and confirm. To remove the background copy, open Change Background (换背景) and restore the default rainy scene (恢复默认雨夜).</p>
+<p>Saved items stay on your device until you delete or replace them or clear the app’s data. To clear all local app data, choose Delete App in iOS. Offload App keeps documents and data.</p>
+<p>Device backups may include app data depending on your settings. Manage backups, exported files and sent messages separately in the relevant services. Deleting local data leaves other people’s copies intact.</p>
+</section>
+<section class="help">
+<h2>Contact the operator</h2>
+<p>Dalian Bumi e-commerce Co., Ltd operates Vibe46. To access, correct or delete information we hold, or to withdraw consent, write “Vibe46 Privacy” in the “Walk With Us” form on the AI46 Labs website. Please leave out photos and tap codes.</p>
+<p>We use the name, contact details and message you provide to handle and reply to your request. We retain them only as needed to do so and meet legal recordkeeping requirements. The website uses <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> to prevent spam. We cannot access or delete data stored only on your device.</p>
+<a class="contact" href="https://ai46labs.com/#join">Open contact form <span aria-hidden="true">↗</span></a>
+</section>
+<p class="host">GitHub Pages hosts this page. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<footer><span>Vibe46 · AI46 Labs</span><a href="#en">Back to top ↑</a></footer>
+</article>
+</main>
+</body>
+</html>
